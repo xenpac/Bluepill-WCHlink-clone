@@ -1,0 +1,44 @@
+Readme for the binary files here and system testing:
+
+cmsis-dap.bin = firmware for the Bluepill board to become a tlink cmsis-dap ARM-debugger dongle.
+
+use serial port ft232 or similar, connect to bluepill uart-1. set Jumper0 to 1. press reset.
+stm32flash.exe -w cmsis-dap.bin -v -g 0x0 COM21   (the COMport that shows up in devicemanager for the ft232)
+(from sourgeforge.net)
+
+---
+
+wchlink_clone.hex = the firmware of this project here to be flashed on the Bluepill board to become a 
+                    WCH-link RISCV debugger dongle for CH32-chips.
+
+using the same serial setup as above:
+stm32flash.exe -w wchlink_clone.hex -v -R COM21
+
+I was using 2 Bluepill boards, one as cmsis-dap-dongle, to debug and flash the second wchlink-dongle.
+
+---
+
+debugprintf-ch32.bin  = firmware for the CH32V003/6 target board connected to the Bluepill WCH-link gongle.
+
+minichlink -w debugprintf-ch32.bin flash -b
+
+Once flashed , it prints constantly over the single-wire interface , through the wchlink dongle over USB to the PC
+minichlink terminal-
+
+start the terminal with 
+minichlink -T
+
+
+---
+
+Testing the hardware serial port on the Bluepill.
+The wchlink firmware also supports a 115200 8N1 serial port to be routed to the PC over USB.
+As such its acting like a FT232 device.
+You can open a Putty Terminal with the related COMPORT to test.
+By bridging the 2 Uart-Pins on the Bluepill, you echo back everything you type, or paste into the terminal.
+
+of corse you can also connect your ch32xxx targets serial port here.
+Its just a serial port.
+
+
+have fun ;)
