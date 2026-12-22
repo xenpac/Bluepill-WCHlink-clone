@@ -43,7 +43,7 @@ A bare-metal **WCH-LinkE (`1A86:8010`)** composite USB debug probe and UART-to-U
 | **Interfaces 3 & 4** | CDC-ACM (`0x02` / `0x0A`) | `0x03` OUT (32B) / `0x83` IN (64B) / `0x84` IN (32B) | 32–64 Bytes | Virtual COM Port (`115200 8N1` bridged to `USART1`) |
 
 ---
-
+![image](img1.jpg)
 ## Flashing the Probe (via ST-Link & OpenOCD)
 
 ### Full Chip Erase
