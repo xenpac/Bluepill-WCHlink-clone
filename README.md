@@ -44,7 +44,7 @@ A bare-metal **WCH-LinkE (`1A86:8010`)** composite USB debug probe and UART-to-U
 
 ---
 ![image](img1.jpg)
-## Flashing the Probe (via ST-Link & OpenOCD)
+## Flashing the WCHlink Probe (via cmsis-dap dongle & OpenOCD)
 
 ### Full Chip Erase
 ```bash
@@ -58,9 +58,9 @@ openocd -f interface/cmsis-dap.cfg -f target/stm32f1x.cfg -c "program build/main
 
 ---
 
-## Usage Examples
+## Usage Examples of the WCHlink dongle:
 
-### Flash & Verify Target Firmware (`minichlink`)
+### Flash & Verify CH32xxx Target Firmware (`minichlink`)
 ```bash
 minichlink -w firmware.bin flash -b
 ```
