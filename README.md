@@ -1,4 +1,4 @@
-# WCH-LinkE Composite USB Debug & UART Probe Clone (STM32F103) Bluepill
+# WCH-LinkE Bluepill (STM32F103), Composite USB Debug & UART Probe Clone  
 
 A bare-metal **WCH-LinkE (`1A86:8010`)** composite USB debug probe and UART-to-USB bridge running on an **STM32F103C6/8 (Bluepill)** board at 72 MHz.
 
